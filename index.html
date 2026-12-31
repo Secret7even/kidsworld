@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>KIDSWORLD</title>
+<meta name="description" content="KIDSWORLD: kurze, sichere Videos für Kinder von 2 bis 12 Jahren. Mit Quiz, Favoriten und Elternbereich.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#ffd338" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#291745" media="(prefers-color-scheme:dark)">
+<meta name="apple-mobile-web-app-title" content="KIDSWORLD">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a class="logo" href="#start">KIDSWORLD</a>
+<nav aria-label="Hauptmenü"><a href="#start">Start</a><a href="#favoriten">Favoriten</a><a href="#suche">Suche</a><a href="#eltern">Eltern</a></nav>
+<span id="left" role="status"></span><a id="me" href="#profile"></a></header>
+<main id="app" tabindex="-1"></main>
+<dialog id="player" aria-label="Video"></dialog>
+<dialog id="pin" aria-labelledby="pinh"><form id="pinf"><h2 id="pinh">Bitte Eltern holen</h2><p id="pinw"></p><label for="pini">Eltern-PIN</label><input id="pini" type="password" inputmode="numeric" autocomplete="off" maxlength="4"><p id="pine" role="alert"></p><div class="row"><button class="go">Weiter</button><button type="button" class="soft" data-a="pinx">Abbrechen</button></div></form></dialog>
+<script src="scenes.js"></script><script src="videos.js"></script><script src="app.js"></script></body></html>
